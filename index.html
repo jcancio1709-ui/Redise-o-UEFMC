@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UEFMC - Colegio</title>
+  <meta name="description" content="UEFMC — Educación integral, programas, noticias y contacto." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Inicio UEFMC">
+        <div class="logo">
+          <img src="assets/UESMALOGO.png" alt="UEFMC logo" class="logo-img" onerror="this.style.display='none'">
+          <div class="logo-text">
+            <span class="school-name">UEFMC</span>
+            <small class="school-sub">Educación con valores</small>
+          </div>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">☰</button>
+
+      <nav id="main-nav" class="main-nav" role="navigation" aria-label="Menú principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#programas">Programas</a></li>
+          <li><a href="#actividades">Actividades</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#admisiones">Admisiones</a></li>
+          <li><a href="#contacto" class="cta-link">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home" aria-label="Hero principal">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <div class="hero-head">
+            <h1>Formando líderes con corazón y conocimiento</h1>
+          </div>
+
+          <p class="hero-sub">UEFMC impulsa el crecimiento académico, humano y social de cada estudiante mediante programas modernos, deporte y arte.</p>
+
+          <p class="hero-ctas">
+            <a class="btn primary" id="open-admission" href="#admisiones">Inscripciones abiertas</a>
+            <a class="btn outline" href="#noticias">Ver noticias</a>
+          </p>
+
+          <p class="hero-highlights">
+            <strong>Próximo evento:</strong> Feria de Ciencias — 14 de mayo • <strong>Visitas guiadas:</strong> sábados 10:00
+          </p>
+        </div>
+
+        <div class="hero-media" aria-hidden="true">
+          <img src="https://media.istockphoto.com/id/942721690/es/foto/graduado-a-adolescente-apuntando-lejos-con-su-novia.jpg?s=612x612&w=0&k=20&c=P3uE1Bch4yLZYlqSLvDZohW80HXFLCJBiDYhjsnwO9Q=" alt="Estudiantes graduándose y sonriendo en el campus" />
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="container about section">
+      <div class="section-header">
+        <h2>Sobre UEFMC</h2>
+        <p class="lead">Una comunidad educativa que forma con valores, disciplina y creatividad.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text card">
+          <h3>Nuestra misión</h3>
+          <p>Promover el aprendizaje integral, respetando la diversidad y fomentando el pensamiento crítico y la responsabilidad social.</p>
+
+          <h4>Visión</h4>
+          <p>Ser referentes en la región por la calidad educativa y la innovación pedagógica.</p>
+
+          <h4>Valores</h4>
+          <ul class="bullets">
+            <li>Respeto</li>
+            <li>Responsabilidad</li>
+            <li>Solidaridad</li>
+            <li>Creatividad</li>
+          </ul>
+
+          <p><a class="link-more" href="#programas">Ver programas →</a></p>
+        </div>
+
+        <aside class="about-cards">
+          <article class="mini-card card">
+            <img class="card-thumb" src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80" alt="Instalaciones UEFMC">
+            <div>
+              <h4>Instalaciones</h4>
+              <p>Aulas, laboratorios, biblioteca y canchas modernas con acceso para todos.</p>
+            </div>
+          </article>
+
+          <article class="mini-card card">
+             <img class="card-thumb" src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" alt="Docentes UEFMC">
+            <div>
+              <h4>Docentes</h4>
+              <p>Equipo multidisciplinario con formación continua y proyectos pedagógicos innovadores.</p>
+            </div>
+          </article>
+
+          <article class="mini-card card">
+             <img class="card-thumb" src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=800&q=80" alt="Comunidad UEFMC">
+            <div>
+              <h4>Comunidad</h4>
+              <p>Familias y estudiantes participan activamente en proyectos comunitarios y ferias.</p>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <section id="programas" class="container features section">
+      <div class="section-header">
+        <h2>Programas y niveles</h2>
+        <p class="lead">Formación desde inicial hasta secundaria con enfoques por competencias</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="feature card">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=80" alt="Inicial UEFMC">
+          <h3>Inicial</h3>
+          <p>Ambiente cálido y actividades lúdicas para el desarrollo socio-emocional y motor.</p>
+        </article>
+
+        <article class="feature card">
+           <img class="card-thumb" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="Primaria UEFMC">
+          <h3>Primaria</h3>
+          <p>Aprendizaje activo, proyectos interdisciplinarios y talleres de lectura.</p>
+        </article>
+
+        <article class="feature card">
+           <img class="card-thumb" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="Secundaria UEFMC">
+          <h3>Secundaria</h3>
+          <p>Orientación vocacional, investigación y preparación para la educación superior.</p>
+        </article>
+      </div>
+
+      <div class="program-highlights card" aria-hidden="true">
+        <h4>Programas especiales</h4>
+        <p><strong>Inglés intensivo</strong> • <strong>Formación deportiva</strong> • <strong>Talleres artísticos</strong> • <strong>Apoyo psicopedagógico</strong></p>
+      </div>
+    </section>
+
+    <section id="actividades" class="container activities section">
+      <div class="section-header">
+        <h2>Actividades extracurriculares</h2>
+        <p class="lead">Amplia oferta para el desarrollo de talentos</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="Club de Ciencias">
+          <h3>Club de Ciencias</h3>
+          <p>Proyectos de investigación, ferias y mentorías con universidades locales.</p>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=800&q=80" alt="Equipo deportivo">
+          <h3>Equipo deportivo</h3>
+          <p>Fútbol, voleibol, natación y atletismo con entrenadores certificados.</p>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=800&q=80" alt="Talleres de Arte">
+          <h3>Talleres de Arte</h3>
+          <p>Pintura, música y teatro con presentaciones trimestrales.</p>
+        </article>
+      </div>
+
+      <div class="extra content-row">
+        <div class="card">
+          <h4>Horarios de visita</h4>
+          <p>Visitas guiadas los sábados a las 10:00. Reserva previa en la secretaría.</p>
+        </div>
+        <div class="card">
+          <h4>Profesor destacado</h4>
+          <p><strong>Prof. Ana Morales</strong> — Coordinadora de ciencias. 15 años de experiencia en docencia y proyectos STEAM.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="noticias" class="container news section">
+      <div class="section-header">
+        <h2>Noticias y eventos</h2>
+        <p class="lead">Mantente al día con las actividades y logros del colegio</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card card">
+          <img src="https://images.unsplash.com/photo-1567427018141-0584cfcbf1b8?auto=format&fit=crop&w=1200&q=80" alt="Feria de ciencias">
+          <div class="news-body">
+            <h3>Feria de Ciencias 2025</h3>
+            <p>Proyecto sobre energías renovables y soluciones locales. Estudiantes de primaria y secundaria participaron con entusiasmo.</p>
+            <a class="read-more" href="news-1.html">Ver más →</a>
+          </div>
+        </article>
+
+        <article class="news-card card">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqa5js7TfdZeWoKZhKgMZlVyaY-1x_D5VOwQae2yV0LncgGKdumLvNJJXbHLnh6d2_MWWAlOfGcWO6ijrGVJLnbI7SYI3UH02eNB82Xvki64kV3c6ONuaQqE8_UjS4HrPZRaD9xgoaJGHu/w1200-h630-p-k-no-nu/IMG_3110.JPG" alt="Torneo intercolegial">
+          <div class="news-body">
+            <h3>Torneo intercolegial</h3>
+            <p>Nuestros equipos destacaron por el trabajo en equipo y el fair play en el campeonato regional.</p>
+            <a class="read-more" href="news-2.html">Ver más →</a>
+          </div>
+        </article>
+
+        <article class="news-card card">
+           <img src="https://unibagua.edu.pe/images/unifslb/noticias/2023/charla-orientacion-vocacional.jpg" alt="Charla vocacional">
+          <div class="news-body">
+            <h3>Charla vocacional</h3>
+            <p>Universidades locales orientaron a estudiantes sobre opciones de formación técnica y universitaria.</p>
+            <a class="read-more" href="news-3.html">Ver más →</a>
+          </div>
+        </article>
+
+        <article class="news-card card">
+           <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?auto=format&fit=crop&w=1200&q=80" alt="Concurso de literatura">
+          <div class="news-body">
+            <h3>Concurso de Literatura</h3>
+            <p>Estudiantes presentaron ensayos y microrrelatos. Creatividad y sensibilidad en cada propuesta.</p>
+            <a class="read-more" href="news-4.html">Ver más →</a>
+          </div>
+        </article>
+
+        <article class="news-card card">
+           <img src="https://www.laboratoriodereciclaje.org/wp-content/uploads/2024/07/1-2.png" alt="Proyecto de reciclaje">
+          <div class="news-body">
+            <h3>Proyecto de reciclaje</h3>
+            <p>Campaña para reducir residuos con participación de familias y estudiantes.</p>
+            <a class="read-more" href="news-5.html">Ver más →</a>
+          </div>
+        </article>
+
+        <article class="news-card card">
+           <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=80" alt="Exposición artística">
+          <div class="news-body">
+            <h3>Exposición artística</h3>
+            <p>Exposición anual que celebra la creatividad estudiantil en pintura, música y teatro.</p>
+            <a class="read-more" href="news-6.html">Ver más →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="admisiones" class="container admissions section">
+      <div class="section-header">
+        <h2>Admisiones 2026</h2>
+        <p class="lead">Proceso y fechas importantes para futuros estudiantes.</p>
+      </div>
+
+      <div class="admission-grid">
+        <div class="admission-text card">
+          <h3>Inscripciones abiertas</h3>
+          <p>Completa el formulario y comunícate con la secretaría para información sobre requisitos y fechas.</p>
+          <a class="btn primary" id="open-admission-2" href="#contacto">Inscribirme</a>
+        </div>
+
+        <aside class="admission-aside card">
+          <h4>Contacto Secretaría</h4>
+          <p><strong>Email:</strong> mauxsecretaria@uefmc.edu.ec</p>
+          <p><strong>Teléfono:</strong> (05) 7421-5514</p>
+          <p><strong>Horario de atención:</strong> Lun-Vie 08:00–16:30</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contacto" class="container contact section">
+      <div class="section-header"><h2>Contacto</h2></div>
+
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form card" action="#" method="post" novalidate>
+          <label>
+            Nombre
+            <input type="text" name="name" required placeholder="Tu nombre">
+          </label>
+          <label>
+            Correo
+            <input type="email" name="email" required placeholder="correo@ejemplo.com">
+          </label>
+          <label>
+            Teléfono
+            <input type="tel" name="phone" placeholder="(opc)">
+          </label>
+          <label>
+            Mensaje
+            <textarea name="message" rows="5" required placeholder="Escribe tu mensaje..."></textarea>
+          </label>
+          <p><button class="btn primary" type="submit">Enviar mensaje</button></p>
+        </form>
+
+        <div class="contact-info card">
+          <h4>Visítanos</h4>
+          <p>Vuelta Larga, Esmeraldas, Ecuador</p>
+          <p>Horario: Lun-Vie 08:00–17:00</p>
+          
+          <div class="map-placeholder" aria-hidden="true">
+            <iframe 
+              src="https://maps.google.com/maps?q=Unidad+Educativa+Fiscomisional+Maria+Auxiliadora+Esmeraldas&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+    </section>
+
+    <section class="container gallery section">
+      <div class="section-header">
+        <h2>Galería y testimonios</h2>
+        <p class="lead">Un vistazo a nuestra vida escolar</p>
+      </div>
+
+      <div class="gallery-grid">
+         <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80" alt="Clase en progreso">
+        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1200&q=80" alt="Biblioteca escolar">
+        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=80" alt="Estudiantes conversando">
+      </div>
+
+      <div class="testimonials">
+        <blockquote class="card">
+          <p>"UEFMC ha sido el mejor lugar para que mi hijo descubra su pasión por la ciencia. Profesores y familia trabajan juntos."</p>
+          <cite>— María G., madre</cite>
+        </blockquote>
+
+        <blockquote class="card">
+          <p>"Las actividades extracurriculares permitieron a mi hija desarrollar confianza y habilidades sociales."</p>
+          <cite>— Carlos R., padre</cite>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> UEFMC — Todos los derechos reservados</p>
+      <nav class="footer-nav" aria-label="Enlaces rápidos">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#">Privacidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="modal-admission" class="modal" role="dialog" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" aria-label="Cerrar" data-close>✕</button>
+      <h3 id="modal-title">Formulario de Inscripción</h3>
+      <form class="modal-form" action="#" method="post" novalidate>
+        <label>Nombre completo<input type="text" name="fullname" required></label>
+        <label>Correo<input type="email" name="email" required></label>
+        <label>Teléfono<input type="tel" name="phone"></label>
+        <label>Nivel de interés
+          <select name="level">
+            <option>Inicial</option>
+            <option>Primaria</option>
+            <option>Secundaria</option>
+          </select>
+        </label>
+        <p><button class="btn primary" type="submit">Enviar inscripción</button></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<script>
+  // Comportamiento de navegación, modal, forms y toast
+  (function(){
+    const btn = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('main-nav');
+    const navLinks = nav.querySelectorAll('a[href^="#"]');
+    const body = document.body;
+
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+      body.classList.toggle('no-scroll', !expanded);
+    });
+
+    function scrollToEl(targetEl){
+      const headerOffset = 76;
+      const elementPosition = targetEl.getBoundingClientRect().top + window.pageYOffset;
+      const offsetPosition = elementPosition - headerOffset;
+      window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+    }
+
+    navLinks.forEach(a => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) scrollToEl(target);
+        if (nav.classList.contains('open')) {
+          nav.classList.remove('open');
+          btn.setAttribute('aria-expanded','false');
+          body.classList.remove('no-scroll');
+        }
+      });
+    });
+
+    // Modal logic
+    const modal = document.getElementById('modal-admission');
+    const openBtns = document.querySelectorAll('#open-admission, #open-admission-2');
+    const closeEls = modal.querySelectorAll('[data-close]');
+
+    openBtns.forEach(b => b.addEventListener('click', (e)=>{
+      e.preventDefault();
+      openModal();
+    }));
+    closeEls.forEach(el => el.addEventListener('click', closeModal));
+    modal.addEventListener('keydown', (e)=>{
+      if (e.key === 'Escape') closeModal();
+    });
+
+    function openModal(){
+      modal.setAttribute('aria-hidden','false');
+      modal.classList.add('open');
+      body.classList.add('no-scroll');
+      const first = modal.querySelector('input, select, textarea, button');
+      if (first) first.focus();
+    }
+    function closeModal(){
+      modal.setAttribute('aria-hidden','true');
+      modal.classList.remove('open');
+      body.classList.remove('no-scroll');
+    }
+
+    // Modal form demo submit
+    const modalForm = modal.querySelector('.modal-form');
+    modalForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      showToast('Inscripción enviada. Nos contactaremos pronto.', 4500);
+      closeModal();
+    });
+
+    // Contact form: show toast on submit and clear form
+    const contactForm = document.getElementById('contactForm');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const formData = new FormData(contactForm);
+      if (!formData.get('name') || !formData.get('email') || !formData.get('message')) {
+        showToast('Por favor completa los campos requeridos.', 3000);
+        return;
+      }
+      showToast('Mensaje enviado. Gracias por contactarnos.', 4000);
+      contactForm.reset();
+    });
+
+    // TOAST implementation
+    const toastEl = document.getElementById('toast');
+    let toastTimeout = null;
+    function showToast(message, duration = 3000){
+      if (toastTimeout) { clearTimeout(toastTimeout); toastTimeout = null; }
+      toastEl.textContent = message;
+      toastEl.classList.add('visible');
+      toastTimeout = setTimeout(() => {
+        toastEl.classList.remove('visible');
+      }, duration);
+    }
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Close nav when clicking outside on mobile
+    document.addEventListener('click', (e) => {
+      if (nav.classList.contains('open') && !nav.contains(e.target) && !btn.contains(e.target)) {
+        nav.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        body.classList.remove('no-scroll');
+      }
+    });
+
+  })();
+</script>
+</body>
+</html>

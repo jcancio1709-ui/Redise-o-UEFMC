@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Proyecto de reciclaje — UEFMC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Volver a inicio">
+        <div class="logo">
+          <img src="assets/UESMALOGO.png" alt="UEFMC logo" class="logo-img" onerror="this.style.display='none'">
+          <div class="logo-text"><span class="school-name">UEFMC</span></div>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <article class="card">
+        <h1>Proyecto de reciclaje</h1>
+        <p class="lead">Fecha: campaña 2025 — Colegio y comunidad</p>
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1200&q=80" alt="Proyecto de reciclaje" style="width:100%;height:360px;object-fit:cover;border-radius:8px;margin:1rem 0">
+        <h2>Descripción</h2>
+        <p>Campaña de reciclaje con puntos de acopio dentro del colegio. Los estudiantes diseñaron concursos para reutilizar materiales y crearon posters informativos para la comunidad.</p>
+
+        <h3>Resultados</h3>
+        <ul>
+          <li>Se recolectaron más de 1 tonelada de material reciclable</li>
+          <li>Reciclaje creativo en talleres de arte</li>
+          <li>Colaboración con el ayuntamiento para la gestión</li>
+        </ul>
+
+        <p><a class="btn outline" href="index.html">← Volver</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> UEFMC — Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Torneo Intercolegial — UEFMC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Volver a inicio">
+        <div class="logo">
+          <img src="assets/UESMALOGO.png" alt="UEFMC logo" class="logo-img" onerror="this.style.display='none'">
+          <div class="logo-text"><span class="school-name">UEFMC</span></div>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <article class="card">
+        <h1>Torneo Intercolegial 2025</h1>
+        <p class="lead">Fecha: 02 de abril de 2025 — Sede: Estadio Municipal</p>
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80" alt="Torneo intercolegial" style="width:100%;height:360px;object-fit:cover;border-radius:8px;margin:1rem 0">
+        <h2>Resumen</h2>
+        <p>Nuestros equipos participaron en fútbol, voleibol y atletismo. Más allá de los resultados, el torneo fue una oportunidad para reforzar valores de compañerismo y respeto entre instituciones de la región.</p>
+
+        <h3>Resultados destacados</h3>
+        <ul>
+          <li>Fútbol (categoría juvenil): semifinalistas</li>
+          <li>Voleibol (categoría femenina): subcampeonas</li>
+          <li>Atletismo: medallas en 100m y salto largo</li>
+        </ul>
+
+        <h3>Historias inspiradoras</h3>
+        <p>El equipo de atletismo contó con la participación de estudiantes de diversos niveles que entrenaron durante meses, demostrando disciplina y trabajo en equipo.</p>
+
+        <h3>Proyección deportiva</h3>
+        <p>La dirección deportiva planifica un programa de entrenamiento y contacto con clubes locales para fomentar el talento y oportunidades de becas.</p>
+
+        <p><a class="btn outline" href="index.html">← Volver</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> UEFMC — Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
